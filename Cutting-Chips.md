@@ -4,7 +4,7 @@ We use wafers that are slightly more conductive than typical phosforous doped si
 
 # Cutting Diagrams
 
-![5x5 mm diagram](https://github.com/BWHCNI/protocols/blob/master/5mm_wafer_diagram.svg)
+[[https://github.com/BWHCNI/protocols/blob/master/5mm_wafer_diagram.svg | 5x5 mm diagram]]
 
 ![16x16 mm diagram](https://github.com/BWHCNI/protocols/blob/master/16mm_wafer_diagram.svg)
 
