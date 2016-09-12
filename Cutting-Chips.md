@@ -28,4 +28,4 @@ You can get 8 35x16 mm chips from a 100mm wafer.
 
 # Cutting
 
-We have our wafers cut at MIT's [Microsystems Technology Laboratories](http://www-mtl.mit.edu/) by Dan Adams (dan at mtl.mit.edu) or Ryan O'Keefe (rmokeefe at mit.ed). Most EE departments should have a precision diamond saw, and there are many commercial companies (just google (silicon wafer dicing)[https://www.google.com/?client=ubuntu#channel=fs&q=silicon+wafer+dicing+service]
+We have our wafers cut at MIT's [Microsystems Technology Laboratories](http://www-mtl.mit.edu/) by Dan Adams (dan at mtl.mit.edu) or Ryan O'Keefe (rmokeefe at mit.ed). Most EE departments should have a precision diamond saw, and there are many commercial companies (just google [silicon wafer dicing](https://www.google.com/?client=ubuntu#channel=fs&q=silicon+wafer+dicing+service) .)
