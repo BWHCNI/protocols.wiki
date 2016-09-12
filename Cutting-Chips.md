@@ -14,6 +14,8 @@ Wafers can be purchased from WRS Materials (our usual supplier, now [PureWafer](
 
 # Cutting Diagrams
 
+Note that the sizes below are for the **cut chips**, they are not the spacing of the cuts and don't take saw kerf/width into account.
+
 ![5x5 mm diagram](https://github.com/BWHCNI/protocols/blob/master/5mm_wafer_diagram.png)
 
 ![16x16 mm diagram](https://github.com/BWHCNI/protocols/blob/master/16mm_wafer_diagram.png)
@@ -25,3 +27,5 @@ Chips that cross the edge of the wafer are (obviously) waste.
 You can get 8 35x16 mm chips from a 100mm wafer.
 
 # Cutting
+
+We have our wafers cut at MIT's [Microsystems Technology Laboratories](http://www-mtl.mit.edu/) by Dan Adams (dan at mtl.mit.edu) or Ryan O'Keefe (rmokeefe at mit.ed). Most EE departments should have a precision diamond saw, and there are many commercial companies (just google (silicon wafer dicing)[https://www.google.com/?client=ubuntu#channel=fs&q=silicon+wafer+dicing+service]
