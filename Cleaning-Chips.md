@@ -1,4 +1,5 @@
-Protocol: Washing and Sterilizing Silicon Chips for MIMS Analysis
+#DRAFT! Do NOT use.
+#Protocol: Washing and Sterilizing Silicon Chips for MIMS Analysis
 
 SILICON WAFERS:
 - Pre-cut silicon (Si) wafers (Product #: 16008) are purchased from Ted Pella, Inc. (http://www.tedpella.com/),
